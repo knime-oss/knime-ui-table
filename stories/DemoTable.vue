@@ -103,7 +103,7 @@ const props = defineProps({
   showTableSize: Boolean,
   rowLabel: {
     type: String,
-    default: "",
+    default: "Rows",
   },
   containerHeight: {
     type: String,
