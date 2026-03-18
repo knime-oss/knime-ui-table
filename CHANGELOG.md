@@ -1,5 +1,11 @@
 # @knime/knime-ui-table
 
+## 0.8.2
+
+### Patch Changes
+
+- 7378b51: Switch hyphen to en-dash and use given row label also for multiple pages
+
 ## 0.8.1
 
 ### Patch Changes
