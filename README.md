@@ -1,6 +1,6 @@
 # KNIME® UI Table
 
-[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=KNIME_knime-ui-table&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=KNIME_knime-ui-table)
+[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=knime_knime-ui-table&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=knime_knime-ui-table)
 
 This repository is maintained by the [KNIME UI Extensions Development Team](mailto:team-ui-extensions@knime.com).
 
